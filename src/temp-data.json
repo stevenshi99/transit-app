@@ -1,0 +1,599 @@
+{
+    "ServiceDelivery": {
+        "ResponseTimestamp": "2025-12-02T04:10:36Z",
+        "ProducerRef": "SF",
+        "Status": true,
+        "StopMonitoringDelivery": {
+            "version": "1.4",
+            "ResponseTimestamp": "2025-12-02T04:10:36Z",
+            "Status": true,
+            "MonitoredStopVisit": [
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "N",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11929744_M11"
+                        },
+                        "PublishedLineName": "JUDAH",
+                        "OperatorRef": "SF",
+                        "OriginRef": "15223",
+                        "OriginName": "Judah/La Playa/Ocean Beach",
+                        "DestinationRef": "15239",
+                        "DestinationName": "King St & 4th St",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.419205",
+                            "Latitude": "37.7751503"
+                        },
+                        "Bearing": "45.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2063",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Caltrain/Ballpark",
+                            "AimedArrivalTime": "2025-12-02T04:10:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:11:37Z",
+                            "AimedDepartureTime": "2025-12-02T04:10:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "L",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11928221_M11"
+                        },
+                        "PublishedLineName": "TARAVAL",
+                        "OperatorRef": "SF",
+                        "OriginRef": "16932",
+                        "OriginName": "Wawona/46th Ave /Sf Zoo",
+                        "DestinationRef": "14509",
+                        "DestinationName": "The Embarcadero & Folsom St",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.420609",
+                            "Latitude": "37.7740669"
+                        },
+                        "Bearing": "45.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2019",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Third St & 23rd St",
+                            "AimedArrivalTime": "2025-12-02T04:11:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:12:01Z",
+                            "AimedDepartureTime": "2025-12-02T04:11:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "K",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11926973_M11"
+                        },
+                        "PublishedLineName": "INGLESIDE",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17778",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.426872",
+                            "Latitude": "37.7691154"
+                        },
+                        "Bearing": "45.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2095",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:15:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:13:07Z",
+                            "AimedDepartureTime": "2025-12-02T04:15:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "M",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11929100_M11"
+                        },
+                        "PublishedLineName": "OCEAN VIEW",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17164",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.43544",
+                            "Latitude": "37.762516"
+                        },
+                        "Bearing": "45.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2120",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:16:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:15:09Z",
+                            "AimedDepartureTime": "2025-12-02T04:16:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "N",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11929657_M11"
+                        },
+                        "PublishedLineName": "JUDAH",
+                        "OperatorRef": "SF",
+                        "OriginRef": "15223",
+                        "OriginName": "Judah/La Playa/Ocean Beach",
+                        "DestinationRef": "15239",
+                        "DestinationName": "King St & 4th St",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.44883",
+                            "Latitude": "37.7663841"
+                        },
+                        "Bearing": "60.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2104",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Caltrain/Ballpark",
+                            "AimedArrivalTime": "2025-12-02T04:20:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:19:39Z",
+                            "AimedDepartureTime": "2025-12-02T04:20:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "J",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11926093_M11"
+                        },
+                        "PublishedLineName": "CHURCH",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17778",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.42688",
+                            "Latitude": "37.7567062"
+                        },
+                        "Bearing": "345.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2043",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:19:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:21:59Z",
+                            "AimedDepartureTime": "2025-12-02T04:19:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "N",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11929658_M11"
+                        },
+                        "PublishedLineName": "JUDAH",
+                        "OperatorRef": "SF",
+                        "OriginRef": "15223",
+                        "OriginName": "Judah/La Playa/Ocean Beach",
+                        "DestinationRef": "15239",
+                        "DestinationName": "King St & 4th St",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.454163",
+                            "Latitude": "37.7652664"
+                        },
+                        "Bearing": "75.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2009",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Caltrain/Ballpark",
+                            "AimedArrivalTime": "2025-12-02T04:24:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:22:01Z",
+                            "AimedDepartureTime": "2025-12-02T04:24:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "L",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11928222_M11"
+                        },
+                        "PublishedLineName": "TARAVAL",
+                        "OperatorRef": "SF",
+                        "OriginRef": "16932",
+                        "OriginName": "Wawona/46th Ave /Sf Zoo",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.470726",
+                            "Latitude": "37.7413673"
+                        },
+                        "Bearing": "90.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2146",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:20:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:22:13Z",
+                            "AimedDepartureTime": "2025-12-02T04:20:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "M",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11929109_M11"
+                        },
+                        "PublishedLineName": "OCEAN VIEW",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17164",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "14509",
+                        "DestinationName": "The Embarcadero & Folsom St",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.472244",
+                            "Latitude": "37.7338829"
+                        },
+                        "Bearing": "30.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2052",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:27:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:25:08Z",
+                            "AimedDepartureTime": "2025-12-02T04:27:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "L",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11928223_M11"
+                        },
+                        "PublishedLineName": "TARAVAL",
+                        "OperatorRef": "SF",
+                        "OriginRef": "16932",
+                        "OriginName": "Wawona/46th Ave /Sf Zoo",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.501534",
+                            "Latitude": "37.7419014"
+                        },
+                        "Bearing": "75.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2023",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:35:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:33:59Z",
+                            "AimedDepartureTime": "2025-12-02T04:35:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "J",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11926082_M11"
+                        },
+                        "PublishedLineName": "CHURCH",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17778",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.440544",
+                            "Latitude": "37.7282448"
+                        },
+                        "Bearing": "15.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2180",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:34:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:35:26Z",
+                            "AimedDepartureTime": "2025-12-02T04:34:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "M",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11929074_M11"
+                        },
+                        "PublishedLineName": "OCEAN VIEW",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17164",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.458656",
+                            "Latitude": "37.7132072"
+                        },
+                        "Bearing": "255.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2080",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:40:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:38:13Z",
+                            "AimedDepartureTime": "2025-12-02T04:40:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "K",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11926975_M11"
+                        },
+                        "PublishedLineName": "INGLESIDE",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17778",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.447189",
+                            "Latitude": "37.7211571"
+                        },
+                        "Bearing": "135.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2035",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:30:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:38:24Z",
+                            "AimedDepartureTime": "2025-12-02T04:30:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "2025-12-02T04:10:28Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "K",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11926976_M11"
+                        },
+                        "PublishedLineName": "INGLESIDE",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17778",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "-122.447105",
+                            "Latitude": "37.7212486"
+                        },
+                        "Bearing": "0.0000000000",
+                        "Occupancy": "seatsAvailable",
+                        "VehicleRef": "2102",
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "false",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:45:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:43:15Z",
+                            "AimedDepartureTime": "2025-12-02T04:45:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                },
+                {
+                    "RecordedAtTime": "1970-01-01T00:00:00Z",
+                    "MonitoringRef": "15727",
+                    "MonitoredVehicleJourney": {
+                        "LineRef": "J",
+                        "DirectionRef": "IB",
+                        "FramedVehicleJourneyRef": {
+                            "DataFrameRef": "2025-12-01",
+                            "DatedVehicleJourneyRef": "11926081_M11"
+                        },
+                        "PublishedLineName": "CHURCH",
+                        "OperatorRef": "SF",
+                        "OriginRef": "17778",
+                        "OriginName": "San Jose Ave & Geneva Ave",
+                        "DestinationRef": "16992",
+                        "DestinationName": "Metro Embarcadero Station",
+                        "Monitored": true,
+                        "InCongestion": null,
+                        "VehicleLocation": {
+                            "Longitude": "",
+                            "Latitude": ""
+                        },
+                        "Bearing": null,
+                        "Occupancy": null,
+                        "VehicleRef": null,
+                        "MonitoredCall": {
+                            "StopPointRef": "15727",
+                            "StopPointName": "Metro Civic Center Station/Downtn",
+                            "VehicleLocationAtStop": "",
+                            "VehicleAtStop": "",
+                            "DestinationDisplay": "Embarcadero Station",
+                            "AimedArrivalTime": "2025-12-02T04:49:15Z",
+                            "ExpectedArrivalTime": "2025-12-02T04:58:54Z",
+                            "AimedDepartureTime": "2025-12-02T04:49:15Z",
+                            "ExpectedDepartureTime": null,
+                            "Distances": ""
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}
